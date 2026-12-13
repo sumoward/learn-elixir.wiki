@@ -10,6 +10,7 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 - **[Setup and Build](Setup-and-Build)** — Elixir 1.20.5 / OTP 29.2 prerequisites (`asdf` / Homebrew), running `mix lesson showcase`, IEx usage, and CI checks
 - **[Topics and Structure](Topics-and-Structure)** — Supervision tree Mermaid diagram, `lib/` modules, 10 `docs/` lessons, Mix tasks, and ExUnit tests
 - **[Learning Notes](Learning-Notes)** — All 10 guided lessons (`01-matching.md` through `10-macros.md`), what OTP crash recovery actually demonstrates, and intentional boundaries
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — How AI agents interacted with Elixir/OTP, what automated review caught across PRs #1–#4, and when to document scope boundaries
 
 ## What Was Explored Here
 
